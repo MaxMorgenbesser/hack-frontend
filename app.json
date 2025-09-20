@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "hack-frontend",
-    "slug": "hack-frontend",
+    "slug": "hack2025",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -9,7 +9,17 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "entitlements": {
+        "aps-environment": "production"
+      },
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      },
+      "supportsTablet": true,
+      "bundleIdentifier": "com.betterapps.sleep"
+     
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +29,9 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.betterapps.sleep"
+  
     },
     "web": {
       "output": "static",
@@ -43,6 +55,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b822a2b9-1898-4688-ab9a-52f445e30968"
+      }
+    },
+    "owner": "maxmorgenbesser"
   }
 }
